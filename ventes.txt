@@ -1,0 +1,5 @@
+date,ville,produit,prix
+2025-01-01,Casablanca,Stylo,10
+2025-01-02,Rabat,Cahier,15
+2025-01-03,Casablanca,Cahier,20
+2025-01-04,Marrakech,Stylo,12
